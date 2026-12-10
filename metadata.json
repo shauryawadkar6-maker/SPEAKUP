@@ -1,0 +1,6 @@
+{
+  "name": "Eloquence",
+  "description": "AI-powered personal growth and communication development coach with interactive assessments, public speaking feedback, real-life conversation simulations, debate sparring, and personalized learning roadmaps.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

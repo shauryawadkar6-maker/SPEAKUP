@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Manrope', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    --bg-canvas: #f8fafc;
+    --bg-surface: #ffffff;
+    --bg-subtle: #f1f5f9;
+    --bg-sidebar: #0f172a;
+    --border-surface: #e2e8f0;
+    --accent-bg: #4f46e5;
+    --accent-bg-hover: #4338ca;
+    --accent-fg: #ffffff;
+    --accent-text: #4338ca;
+    --accent-glow: 0 0 #0000;
+    --radar-fill: rgba(79, 70, 229, 0.16);
+    --radar-stroke: #4f46e5;
+    --radar-dot: #0f172a;
+    --radar-grid: #e2e8f0;
+  }
+
+  .dark {
+    --bg-canvas: #090e1a;
+    --bg-surface: #111827;
+    --bg-subtle: #1e293b;
+    --bg-sidebar: #070b14;
+    --border-surface: #1e293b;
+    --accent-bg: #6366f1;
+    --accent-bg-hover: #818cf8;
+    --accent-fg: #ffffff;
+    --accent-text: #a5b4fc;
+    --accent-glow: 0 0 #0000;
+    --radar-fill: rgba(99, 102, 241, 0.22);
+    --radar-stroke: #818cf8;
+    --radar-dot: #e0e7ff;
+    --radar-grid: #334155;
+  }
+
+  .dark.theme-neon {
+    --bg-canvas: #050811;
+    --bg-surface: #0b1120;
+    --bg-subtle: #111b33;
+    --bg-sidebar: #04060e;
+    --border-surface: rgba(34, 211, 238, 0.26);
+    --accent-bg: #22d3ee;
+    --accent-bg-hover: #67e8f9;
+    --accent-fg: #040814;
+    --accent-text: #22d3ee;
+    --accent-glow: 0 0 22px -4px rgba(34, 211, 238, 0.48);
+    --radar-fill: rgba(34, 211, 238, 0.20);
+    --radar-stroke: #22d3ee;
+    --radar-dot: #c084fc;
+    --radar-grid: rgba(56, 189, 248, 0.22);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: #0f172a;
+  }
+
+  .dark body {
+    color: #f1f5f9;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.neon-card-accent {
+  box-shadow: none;
+}
+
+.theme-neon .neon-card-accent {
+  box-shadow: 0 0 24px -10px rgba(34, 211, 238, 0.25), inset 0 1px 0 0 rgba(34, 211, 238, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
